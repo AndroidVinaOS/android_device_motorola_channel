@@ -1,0 +1,2 @@
+add_lunch_combo vina_channel-eng
+add_lunch_combo vina_channel-userdebug
